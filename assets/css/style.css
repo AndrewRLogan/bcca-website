@@ -242,6 +242,15 @@ h2 { font-size: 1.55rem; }
   margin: 0 auto 16px;
 }
 
+.committee-group-image {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 20px auto 0;
+  border-radius: 12px;
+}
+
 .member-card {
   display: flex;
   flex-direction: row;
