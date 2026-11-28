@@ -234,6 +234,23 @@ h2 { font-size: 1.55rem; }
   font-size: 1.2rem;
 }
 
+.provider-approval-image {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0 auto 16px;
+}
+
+.committee-group-image {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 20px auto 0;
+  border-radius: 12px;
+}
+
 .member-card {
   display: flex;
   flex-direction: row;
@@ -384,20 +401,23 @@ h2 { font-size: 1.55rem; }
 }
 
 .footer-membership {
-  display: inline-flex;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: auto;
   align-items: center;
+  column-gap: 12px;
   position: absolute;
   left: 20px;
   top: 50%;
   transform: translateY(-50%);
-  padding: 3px 4px;
-  border-radius: 4px;
-  background: var(--white);
 }
 
 .footer-membership a {
   display: flex;
   align-items: center;
+  padding: 3px 4px;
+  border-radius: 4px;
+  background: var(--white);
 }
 
 .footer-membership img {
